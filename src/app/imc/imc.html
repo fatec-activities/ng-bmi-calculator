@@ -1,0 +1,29 @@
+<div class="row">
+  <form class="container border" [formGroup]="imcForm">
+    <h1>IMC Calculator</h1>
+
+    <div class="in-line">
+      <label>Height:</label>
+      <input (keyup)="OnKeyUp()" id="height" formControlName="height" type="number" class="border"
+        placeholder="000cm or 0.0m">
+    </div>
+
+    <div class="in-line">
+      <label>Weight:</label>
+      <input formControlName="weight" type="number" class="border" placeholder="0,0kg">
+    </div>
+
+    <hr>
+
+    <button (click)="Calculate()" type="button">Calculate</button>
+
+    <div class="result hidden" id="result-div">
+      <label id="result">Your IMC is <strong>{{response}}</strong></label>
+      <label id="result">Your classification is <strong>{{bmiClass}}</strong></label>
+    </div>
+  </form>
+
+  <div class="container border hidden" id="result-image">
+    <img class="image" src="{{imagePath}}" alt="">
+  </div>
+</div>

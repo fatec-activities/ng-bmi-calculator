@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ng-bmi-calculator": {
+    "imc": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -66,10 +66,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ng-bmi-calculator:build:production"
+              "buildTarget": "imc:build:production"
             },
             "development": {
-              "buildTarget": "ng-bmi-calculator:build:development"
+              "buildTarget": "imc:build:development"
             }
           },
           "defaultConfiguration": "development"

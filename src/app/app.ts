@@ -7,5 +7,5 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('ng-bmi-calculator');
+  protected readonly title = signal('imc');
 }
